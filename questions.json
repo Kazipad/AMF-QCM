@@ -8926,5 +8926,2597 @@
   ],
   "correct": "Amortir ces souscriptions sur 5 ans",
   "explication": "Selon la fiche AMF 12.4, ces souscriptions sont amortissables sur 5 ans."
+ },
+ {
+  "id": "S4-001",
+  "theme": 2,
+  "par": "2.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.1",
+  "question": "Le contrôle du respect des horaires de travail par les salariés d'un PSI relève :",
+  "option": [
+   "Du supérieur hiérarchique et des ressources humaines",
+   "Du responsable de la conformité, comme toute autre règle",
+   "De l'AMF, lors de ses contrôles sur place"
+  ],
+  "correct": "Du supérieur hiérarchique et des ressources humaines",
+  "explication": "La conformité contrôle les règles bancaires et financières, pas le droit du travail. Les horaires relèvent du manager et des RH ; l'AMF ne les contrôle pas non plus."
+ },
+ {
+  "id": "S4-002",
+  "theme": 2,
+  "par": "2.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.1",
+  "question": "Au sein d'un PSI, la fonction conformité est rattachée :",
+  "option": [
+   "Directement à la Direction",
+   "À la direction commerciale qu'elle contrôle",
+   "À l'association professionnelle du PSI"
+  ],
+  "correct": "Directement à la Direction",
+  "explication": "Elle doit être autonome par rapport aux activités contrôlées : un rattachement au commercial la placerait sous l'autorité de ceux qu'elle surveille. L'association professionnelle est extérieure au PSI."
+ },
+ {
+  "id": "S4-003",
+  "theme": 2,
+  "par": "2.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.1",
+  "question": "Les deux principes déontologiques fondamentaux qui s'imposent à un PSI sont :",
+  "option": [
+   "L'intégrité du marché et l'intérêt des clients",
+   "L'intégrité du marché et la performance des produits",
+   "La rentabilité du PSI et l'intérêt des clients"
+  ],
+  "correct": "L'intégrité du marché et l'intérêt des clients",
+  "explication": "Un PSI préserve le marché et l'intérêt de ses clients. Sa propre rentabilité et la performance des produits ne sont pas des principes déontologiques."
+ },
+ {
+  "id": "S4-004",
+  "theme": 2,
+  "par": "2.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.1",
+  "question": "Les règles de déontologie applicables à un PSI :",
+  "option": [
+   "Figurent en partie dans le code monétaire et financier",
+   "Sont uniquement fixées en interne par chaque PSI",
+   "Sont facultatives pour les PSI de petite taille"
+  ],
+  "correct": "Figurent en partie dans le code monétaire et financier",
+  "explication": "Agir de manière honnête, loyale et professionnelle ou gérer les conflits d'intérêts sont des obligations prévues par les textes, quelle que soit la taille du PSI."
+ },
+ {
+  "id": "S4-005",
+  "theme": 2,
+  "par": "2.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.1",
+  "question": "Pour exercer ses contrôles, la fonction conformité :",
+  "option": [
+   "A accès à toutes les informations utiles",
+   "Demande l'accord de chaque service avant de le contrôler",
+   "Se limite aux activités désignées chaque année par l'AMF"
+  ],
+  "correct": "A accès à toutes les informations utiles",
+  "explication": "Elle dispose de moyens suffisants et accède aux informations pertinentes sur tous les secteurs du PSI. Un accord préalable des services contrôlés lui ôterait son indépendance."
+ },
+ {
+  "id": "S4-006",
+  "theme": 2,
+  "par": "2.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.1",
+  "question": "Un code de bonne conduite professionnel peut être élaboré :",
+  "option": [
+   "Par une association professionnelle",
+   "Uniquement par l'AMF, sans les associations professionnelles",
+   "Uniquement par le ministre chargé de l'économie"
+  ],
+  "correct": "Par une association professionnelle",
+  "explication": "Les codes viennent des associations professionnelles et/ou de l'AMF ; une association peut demander à l'AMF d'approuver le sien. Le mot « uniquement » rend les deux autres réponses fausses."
+ },
+ {
+  "id": "S4-007",
+  "theme": 2,
+  "par": "2.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.2",
+  "question": "Un PSI repère un conflit d'intérêts potentiel avec un client. Il doit :",
+  "option": [
+   "Appliquer les mesures prévues par sa politique de gestion des conflits",
+   "Demander l'autorisation de l'AMF avant de traiter toute opération",
+   "Mettre fin immédiatement à la relation avec le client"
+  ],
+  "correct": "Appliquer les mesures prévues par sa politique de gestion des conflits",
+  "explication": "Le PSI gère lui-même le conflit : il l'identifie, l'encadre, informe le client et s'abstient si nécessaire. Aucune autorisation de l'AMF n'est prévue et la rupture de la relation n'est pas la règle."
+ },
+ {
+  "id": "S4-008",
+  "theme": 2,
+  "par": "2.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.2",
+  "question": "La politique de gestion des conflits d'intérêts d'un PSI :",
+  "option": [
+   "Est fixée par écrit",
+   "Peut rester orale dans un PSI de petite taille",
+   "Est rédigée par l'AMF pour chaque PSI"
+  ],
+  "correct": "Est fixée par écrit",
+  "explication": "La politique est écrite et élaborée par le PSI lui-même, de façon adaptée à sa structure. La taille joue sur son contenu, pas sur l'obligation de l'écrire."
+ },
+ {
+  "id": "S4-009",
+  "theme": 2,
+  "par": "2.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.2",
+  "question": "Les mesures d'un PSI ne suffisent pas à écarter un risque de conflit d'intérêts. Il doit :",
+  "option": [
+   "En informer le client",
+   "En informer l'AMF, sans prévenir le client",
+   "Traiter l'opération sans rien signaler"
+  ],
+  "correct": "En informer le client",
+  "explication": "Quand le risque subsiste, le client doit être informé pour décider en connaissance de cause. Prévenir seulement l'AMF ou se taire ne le protège pas."
+ },
+ {
+  "id": "S4-010",
+  "theme": 2,
+  "par": "2.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.2",
+  "question": "Une « personne concernée » peut-elle passer des ordres de bourse pour son propre compte ?",
+  "option": [
+   "Oui, en informant son PSI sans délai",
+   "Oui, avec une autorisation préalable de l'AMF",
+   "Non, cela lui est interdit dans tous les cas"
+  ],
+  "correct": "Oui, en informant son PSI sans délai",
+  "explication": "La réglementation n'interdit pas les transactions personnelles : elle impose de les notifier au PSI, qui peut en interdire certaines. L'AMF ne délivre pas d'autorisation préalable."
+ },
+ {
+  "id": "S4-011",
+  "theme": 2,
+  "par": "2.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.2",
+  "question": "La liste d'interdiction d'un PSI recense des émetteurs :",
+  "option": [
+   "Sur lesquels le PSI restreint son activité",
+   "Dont les titres ont été radiés de la cote",
+   "Dont les dirigeants sont clients du PSI"
+  ],
+  "correct": "Sur lesquels le PSI restreint son activité",
+  "explication": "Elle vise des émetteurs absents de la liste de surveillance, mais pour lesquels le PSI détient une information sensible ou a pris un engagement. Elle n'a rien à voir avec une radiation de la cote."
+ },
+ {
+  "id": "S4-012",
+  "theme": 2,
+  "par": "2.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.2",
+  "question": "Les éléments figurant sur la liste de surveillance d'un PSI :",
+  "option": [
+   "Sont confidentiels",
+   "Sont communiqués aux clients qui les demandent",
+   "Sont publiés sur son site internet"
+  ],
+  "correct": "Sont confidentiels",
+  "explication": "La liste recense des émetteurs sur lesquels des salariés détiennent une information privilégiée : la diffuser reviendrait à révéler l'existence de cette information."
+ },
+ {
+  "id": "S4-013",
+  "theme": 2,
+  "par": "2.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.2",
+  "question": "Les conversations téléphoniques portant sur des ordres de clients sont conservées :",
+  "option": [
+   "Même si aucune transaction n'a été conclue",
+   "Uniquement si une transaction a été conclue",
+   "Uniquement si le client en fait la demande"
+  ],
+  "correct": "Même si aucune transaction n'a été conclue",
+  "explication": "L'enregistrement sert à contrôler la régularité des opérations. Il couvre aussi les échanges qui n'ont pas abouti, sans demande du client."
+ },
+ {
+  "id": "S4-014",
+  "theme": 2,
+  "par": "2.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.2",
+  "question": "Un salarié constate un manquement à la réglementation financière. Peut-il alerter l'AMF ?",
+  "option": [
+   "Oui, si le manquement relève de la compétence de l'AMF",
+   "Non, une alerte reste toujours interne à l'entreprise",
+   "Oui, mais seulement avec l'accord de son responsable"
+  ],
+  "correct": "Oui, si le manquement relève de la compétence de l'AMF",
+  "explication": "L'alerte peut être interne ou adressée à l'AMF pour ce qui relève d'elle. Elle ne dépend pas de l'accord d'un supérieur et l'anonymat du lanceur d'alerte est préservé."
+ },
+ {
+  "id": "S4-015",
+  "theme": 2,
+  "par": "2.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.2",
+  "question": "Un conseiller en investissements financiers qui exerce seul :",
+  "option": [
+   "Établit une politique de conflits d'intérêts adaptée à sa taille",
+   "Est dispensé de politique de gestion des conflits d'intérêts",
+   "Doit faire valider chacun de ses conseils par l'AMF"
+  ],
+  "correct": "Établit une politique de conflits d'intérêts adaptée à sa taille",
+  "explication": "Le CIF doit avoir une politique opérationnelle et appropriée à sa taille et à son organisation. La taille allège le dispositif, elle n'en dispense pas ; l'AMF ne valide pas les conseils un par un."
+ },
+ {
+  "id": "S4-016",
+  "theme": 2,
+  "par": "2.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.2",
+  "question": "Une personne qui recommande publiquement une action cotée sur les réseaux sociaux doit :",
+  "option": [
+   "Révéler son identité et ses conflits d'intérêts",
+   "Obtenir un agrément de l'AMF avant chaque publication",
+   "Détenir elle-même l'action qu'elle recommande"
+  ],
+  "correct": "Révéler son identité et ses conflits d'intérêts",
+  "explication": "Donner son avis au public sur le prix d'une action est une recommandation d'investissement : identité, sources et conflits d'intérêts doivent être affichés. Aucun agrément par publication n'est exigé."
+ },
+ {
+  "id": "S4-017",
+  "theme": 2,
+  "par": "2.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.3",
+  "question": "Le délai de deux mois pour répondre à une réclamation court à partir :",
+  "option": [
+   "De la date d'envoi de la réclamation",
+   "De la date de réception de la réclamation",
+   "De la date de l'accusé de réception"
+  ],
+  "correct": "De la date d'envoi de la réclamation",
+  "explication": "Les deux délais, 10 jours ouvrables pour l'accusé de réception et 2 mois pour la réponse, partent de l'envoi par le client. Le point de départ est le piège classique."
+ },
+ {
+  "id": "S4-018",
+  "theme": 2,
+  "par": "2.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.3",
+  "question": "Un PSI accuse réception d'une réclamation écrite dans un délai maximal de :",
+  "option": [
+   "Dix jours ouvrables",
+   "Trente jours calendaires",
+   "Deux jours ouvrables"
+  ],
+  "correct": "Dix jours ouvrables",
+  "explication": "10 jours ouvrables pour accuser réception, 2 mois pour répondre, à compter de l'envoi. Il n'existe pas de délai de 30 jours en matière de réclamation."
+ },
+ {
+  "id": "S4-019",
+  "theme": 2,
+  "par": "2.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.3",
+  "question": "Un PSI répond sur le fond à une réclamation au bout de cinq jours. L'accusé de réception :",
+  "option": [
+   "N'est plus nécessaire",
+   "Reste obligatoire dans tous les cas",
+   "Doit être envoyé à l'AMF"
+  ],
+  "correct": "N'est plus nécessaire",
+  "explication": "L'accusé de réception n'est pas exigé si la réponse elle-même parvient au client dans le délai de 10 jours ouvrables. Il s'adresse de toute façon au client, pas à l'AMF."
+ },
+ {
+  "id": "S4-020",
+  "theme": 2,
+  "par": "2.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.3",
+  "question": "Un client exprime son mécontentement par téléphone. Il s'agit :",
+  "option": [
+   "D'une réclamation",
+   "D'une simple demande d'information",
+   "D'une saisine du médiateur"
+  ],
+  "correct": "D'une réclamation",
+  "explication": "Une réclamation est un mécontentement exprimé par écrit ou par oral. Une demande d'information ne traduit pas de mécontentement ; le médiateur n'intervient qu'après une démarche écrite."
+ },
+ {
+  "id": "S4-021",
+  "theme": 2,
+  "par": "2.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.3",
+  "question": "Un client n'a reçu aucune réponse deux mois après sa réclamation écrite. Il peut :",
+  "option": [
+   "Saisir le médiateur de l'AMF",
+   "Seulement engager une action en justice",
+   "Seulement attendre un délai de six mois"
+  ],
+  "correct": "Saisir le médiateur de l'AMF",
+  "explication": "Le médiateur peut être saisi après une réponse insatisfaisante ou en l'absence de réponse sous 2 mois. Le délai de six mois n'existe pas et la justice n'est pas la seule voie."
+ },
+ {
+  "id": "S4-022",
+  "theme": 2,
+  "par": "2.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.3",
+  "question": "Un litige est déjà porté devant un tribunal. La médiation de l'AMF :",
+  "option": [
+   "N'est pas possible",
+   "Reste possible à tout moment",
+   "Devient obligatoire"
+  ],
+  "correct": "N'est pas possible",
+  "explication": "La médiation est une solution hors tribunal : elle est exclue si une action en justice est engagée. Elle n'est jamais une étape obligatoire du procès."
+ },
+ {
+  "id": "S4-023",
+  "theme": 2,
+  "par": "2.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.3",
+  "question": "Le médiateur de l'AMF peut être saisi :",
+  "option": [
+   "Par une personne physique ou morale",
+   "Uniquement par un client professionnel",
+   "Uniquement par un particulier"
+  ],
+  "correct": "Par une personne physique ou morale",
+  "explication": "À la différence de la médiation de la consommation, réservée aux consommateurs, celle de l'AMF est ouverte à tout épargnant ou investisseur, personne physique ou morale."
+ },
+ {
+  "id": "S4-024",
+  "theme": 2,
+  "par": "2.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.3",
+  "question": "Quel litige relève du médiateur de l'AMF ?",
+  "option": [
+   "Un litige sur l'exécution d'un ordre de bourse",
+   "Un litige sur la fiscalité d'un placement",
+   "Un litige sur un contrat d'assurance-vie"
+  ],
+  "correct": "Un litige sur l'exécution d'un ordre de bourse",
+  "explication": "Il traite l'information des investisseurs, l'exécution des ordres, la gestion de portefeuille et la tenue de compte. La fiscalité et l'assurance-vie sont hors de sa compétence."
+ },
+ {
+  "id": "S4-025",
+  "theme": 2,
+  "par": "2.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.3",
+  "question": "La saisine du médiateur de l'AMF :",
+  "option": [
+   "Suspend la prescription de l'action",
+   "Ouvre une procédure de sanction contre le PSI",
+   "Annule l'opération contestée"
+  ],
+  "correct": "Suspend la prescription de l'action",
+  "explication": "Le client ne perd pas son droit d'agir pendant la médiation. Le médiateur propose une solution amiable : il n'annule rien et ne sanctionne pas."
+ },
+ {
+  "id": "S4-026",
+  "theme": 2,
+  "par": "2.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 2.3",
+  "question": "Le service chargé des réclamations est, autant que possible :",
+  "option": [
+   "Séparé des équipes mises en cause",
+   "Composé des conseillers concernés",
+   "Externalisé auprès de l'AMF"
+  ],
+  "correct": "Séparé des équipes mises en cause",
+  "explication": "La séparation garantit un examen impartial. Les conseillers mis en cause seraient juge et partie, et l'AMF ne traite pas les réclamations à la place des PSI."
+ },
+ {
+  "id": "S4-027",
+  "theme": 3,
+  "par": "3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 3",
+  "question": "Un établissement vient de transmettre une déclaration de soupçon à Tracfin. Il :",
+  "option": [
+   "Ne doit pas en informer le client",
+   "Doit en informer le client sous 48 heures",
+   "Doit en informer l'AMF et le client"
+  ],
+  "correct": "Ne doit pas en informer le client",
+  "explication": "La déclaration est confidentielle : la révéler au client est sanctionné pénalement. Tracfin est le seul destinataire des déclarations de soupçon."
+ },
+ {
+  "id": "S4-028",
+  "theme": 3,
+  "par": "3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 3",
+  "question": "Un embargo financier consiste :",
+  "option": [
+   "À restreindre des activités avec certains États",
+   "À suspendre la cotation d'une action après une rumeur",
+   "À limiter les retraits d'espèces des particuliers"
+  ],
+  "correct": "À restreindre des activités avec certains États",
+  "explication": "L'embargo réduit ou interdit les échanges commerciaux et financiers avec un État pour faire pression sur lui. La suspension de cotation relève de l'entreprise de marché."
+ },
+ {
+  "id": "S4-029",
+  "theme": 3,
+  "par": "3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 3",
+  "question": "La réglementation FATCA vise les comptes détenus :",
+  "option": [
+   "Hors des États-Unis par des contribuables américains",
+   "En France par l'ensemble des clients non résidents",
+   "Aux États-Unis par des sociétés françaises cotées"
+  ],
+  "correct": "Hors des États-Unis par des contribuables américains",
+  "explication": "FATCA est une loi américaine contre l'évasion fiscale : les établissements étrangers déclarent au fisc américain les comptes de ses contribuables. Elle ne vise pas tous les non-résidents."
+ },
+ {
+  "id": "S4-030",
+  "theme": 3,
+  "par": "3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 3",
+  "question": "La cartographie des risques de corruption prévue par la loi Sapin 2 s'impose :",
+  "option": [
+   "Aux sociétés dépassant certains seuils",
+   "À toutes les entreprises, quelle que soit leur taille",
+   "Aux seules entreprises cotées en bourse"
+  ],
+  "correct": "Aux sociétés dépassant certains seuils",
+  "explication": "Elle concerne les sociétés d'au moins 500 salariés et de plus de 100 millions d'euros de chiffre d'affaires. Le critère est la taille, pas la cotation."
+ },
+ {
+  "id": "S4-031",
+  "theme": 3,
+  "par": "3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 3",
+  "question": "Dans l'échange automatique d'informations, les données sur les comptes sont transmises :",
+  "option": [
+   "D'une administration fiscale à une autre",
+   "D'un établissement à la police judiciaire",
+   "D'une banque centrale à une autre"
+  ],
+  "correct": "D'une administration fiscale à une autre",
+  "explication": "Les établissements collectent, puis les administrations fiscales échangent entre elles chaque année. L'objectif est fiscal : ni les banques centrales ni la police n'en sont destinataires."
+ },
+ {
+  "id": "S4-032",
+  "theme": 3,
+  "par": "3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 3",
+  "question": "Pour une opération d'un faible montant, un établissement de crédit :",
+  "option": [
+   "Reste soumis à une obligation de vigilance",
+   "Fait toujours une déclaration de soupçon",
+   "Est dispensé de toute vigilance"
+  ],
+  "correct": "Reste soumis à une obligation de vigilance",
+  "explication": "Les seuils déclenchent certaines déclarations, mais la vigilance demeure en dessous. À l'inverse, un petit montant n'est pas suspect en soi."
+ },
+ {
+  "id": "S4-033",
+  "theme": 3,
+  "par": "3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 3",
+  "question": "À l'ouverture du compte d'une société, l'établissement identifie :",
+  "option": [
+   "La société et ses bénéficiaires effectifs",
+   "Uniquement la personne qui signe la convention",
+   "L'ensemble des salariés de la société"
+  ],
+  "correct": "La société et ses bénéficiaires effectifs",
+  "explication": "Le bénéficiaire effectif est la personne physique qui contrôle la société en dernier lieu : l'identifier évite les sociétés-écrans. Le signataire seul ne suffit pas."
+ },
+ {
+  "id": "S4-034",
+  "theme": 4,
+  "par": "4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 4",
+  "question": "Une personne inscrite sur une liste d'initiés :",
+  "option": [
+   "Est informée de son inscription",
+   "N'est jamais informée de son inscription",
+   "Est interdite d'exercer sa profession"
+  ],
+  "correct": "Est informée de son inscription",
+  "explication": "L'initié est prévenu de son inscription et de ses obligations d'abstention. Il peut continuer à travailler, mais sans utiliser ni divulguer l'information."
+ },
+ {
+  "id": "S4-035",
+  "theme": 4,
+  "par": "4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 4",
+  "question": "La déclaration d'une opération suspecte d'abus de marché est adressée :",
+  "option": [
+   "À l'AMF",
+   "À Tracfin",
+   "À l'ORIAS"
+  ],
+  "correct": "À l'AMF",
+  "explication": "Abus de marché : AMF. Blanchiment et financement du terrorisme : Tracfin. L'ORIAS tient seulement le registre des intermédiaires."
+ },
+ {
+  "id": "S4-036",
+  "theme": 4,
+  "par": "4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 4",
+  "question": "Un salarié apprend dans son travail un projet de fusion encore confidentiel. Il :",
+  "option": [
+   "Ne peut ni utiliser ni divulguer cette information",
+   "Peut en parler à ses proches, sans acheter de titres",
+   "Peut acheter des titres, s'il prévient son employeur"
+  ],
+  "correct": "Ne peut ni utiliser ni divulguer cette information",
+  "explication": "Utiliser l'information est une opération d'initié ; la transmettre hors du cadre normal du travail est une divulgation illicite. Prévenir l'employeur ne régularise rien."
+ },
+ {
+  "id": "S4-037",
+  "theme": 4,
+  "par": "4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 4",
+  "question": "La tentative d'abus de marché :",
+  "option": [
+   "Peut être sanctionnée",
+   "N'est pas sanctionnée si l'opération échoue",
+   "Est sanctionnée uniquement pour les banques"
+  ],
+  "correct": "Peut être sanctionnée",
+  "explication": "La réglementation sanctionne aussi les tentatives. Elle s'applique à toute personne, et pas seulement aux établissements financiers."
+ },
+ {
+  "id": "S4-038",
+  "theme": 4,
+  "par": "4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 4",
+  "question": "Pour un même abus de marché, les sanctions administratives et pénales :",
+  "option": [
+   "Ne se cumulent plus",
+   "Sont toutes prononcées par l'AMF",
+   "Se cumulent systématiquement"
+  ],
+  "correct": "Ne se cumulent plus",
+  "explication": "Depuis 2016, un aiguillage oriente le dossier vers une seule voie. L'AMF ne prononce que des sanctions administratives ; la prison relève du juge pénal."
+ },
+ {
+  "id": "S4-039",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Un conseil en investissement peut être délivré :",
+  "option": [
+   "En agence, à distance ou par un outil automatisé",
+   "Uniquement au cours d'un rendez-vous en agence",
+   "Uniquement par écrit, après accord de l'AMF"
+  ],
+  "correct": "En agence, à distance ou par un outil automatisé",
+  "explication": "La réglementation encadre le contenu du conseil, pas son canal : le téléphone, internet et le robot-conseiller sont admis. Le mot « uniquement » signale ici une règle trop stricte."
+ },
+ {
+  "id": "S4-040",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Un outil automatisé recommande un produit inadapté au client. Le responsable est :",
+  "option": [
+   "L'établissement qui fournit le conseil",
+   "L'AMF, qui a autorisé les outils automatisés",
+   "Le client, qui a accepté d'utiliser l'outil"
+  ],
+  "correct": "L'établissement qui fournit le conseil",
+  "explication": "Recourir à un système automatisé ne réduit pas la responsabilité de l'établissement en cas d'inadéquation. Ni le client ni l'AMF ne la reprennent."
+ },
+ {
+  "id": "S4-041",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Les préférences de durabilité du client sont recueillies :",
+  "option": [
+   "Une fois son profil d'investisseur établi",
+   "Avant toute question sur sa situation financière",
+   "Après la souscription du produit recommandé"
+  ],
+  "correct": "Une fois son profil d'investisseur établi",
+  "explication": "Ordre à retenir : profil d'investisseur d'abord, durabilité ensuite, produit à la fin. Les demander en premier fausserait le profil ; après la souscription, il est trop tard."
+ },
+ {
+  "id": "S4-042",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Un client n'exprime aucune opinion en matière de durabilité. Le conseiller :",
+  "option": [
+   "Le considère comme « neutre » sur ce sujet",
+   "Lui propose uniquement des fonds durables",
+   "Refuse de lui fournir un conseil"
+  ],
+  "correct": "Le considère comme « neutre » sur ce sujet",
+  "explication": "L'absence d'opinion ne bloque pas le conseil et n'oriente pas vers des produits durables : le client est simplement considéré comme neutre."
+ },
+ {
+  "id": "S4-043",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Un produit ne répond pas aux préférences de durabilité initiales d'un client. Il peut lui être recommandé :",
+  "option": [
+   "Si le client a révisé ses préférences",
+   "Sans condition ni information du client",
+   "Si l'AMF a donné son accord"
+  ],
+  "correct": "Si le client a révisé ses préférences",
+  "explication": "Le client peut adapter ses préférences s'il le souhaite, et le produit devient alors recommandable. Le conseiller ne peut pas passer outre en silence ; l'AMF n'intervient pas."
+ },
+ {
+  "id": "S4-044",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Après un démarchage, un client signe chez lui un mandat de gestion. Il bénéficie :",
+  "option": [
+   "D'un délai de rétractation",
+   "D'aucun délai, le contrat étant signé",
+   "D'un délai de réflexion de 48 heures"
+  ],
+  "correct": "D'un délai de rétractation",
+  "explication": "Contrat signé (mandat de gestion) : rétractation de 14 jours. Ordre ou titre (réception-transmission, exécution) : réflexion de 48 heures avant de s'engager."
+ },
+ {
+  "id": "S4-045",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Une personne démarchée veut passer un ordre sur des parts d'OPCVM. Elle bénéficie :",
+  "option": [
+   "D'un délai de réflexion",
+   "D'un délai de rétractation de 30 jours",
+   "D'une garantie de remboursement"
+  ],
+  "correct": "D'un délai de réflexion",
+  "explication": "Un ordre exécuté ne se défait pas : la protection joue donc avant, par un délai de réflexion de 48 heures. La rétractation concerne les contrats, comme le mandat de gestion."
+ },
+ {
+  "id": "S4-046",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Un conseiller se rend au domicile d'un particulier, à la demande de ce dernier. Il s'agit :",
+  "option": [
+   "D'un acte de démarchage",
+   "D'une visite sans règle particulière",
+   "D'une vente à distance"
+  ],
+  "correct": "D'un acte de démarchage",
+  "explication": "Se rendre physiquement au domicile ou sur le lieu de travail d'une personne physique est un démarchage, quel que soit celui qui a pris l'initiative."
+ },
+ {
+  "id": "S4-047",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Un démarcheur peut-il signer un contrat au nom de l'établissement qui le mandate ?",
+  "option": [
+   "Non, cela lui est interdit",
+   "Oui, s'il détient sa carte de démarcheur",
+   "Oui, si le client est d'accord"
+  ],
+  "correct": "Non, cela lui est interdit",
+  "explication": "Le démarcheur ne peut ni signer au nom de l'établissement ni, en principe, recevoir de fonds. La carte de démarchage l'identifie, elle ne lui donne pas ce pouvoir."
+ },
+ {
+  "id": "S4-048",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Un démarcheur peut proposer :",
+  "option": [
+   "Les produits pour lesquels il a reçu un mandat",
+   "Tous les produits, si le client le demande",
+   "Tous les produits agréés par l'AMF"
+  ],
+  "correct": "Les produits pour lesquels il a reçu un mandat",
+  "explication": "Son champ d'action est limité au mandat ou aux instructions reçues. Ni la demande du client ni l'agrément du produit n'élargissent ce mandat."
+ },
+ {
+  "id": "S4-049",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Est interdit au démarchage un produit :",
+  "option": [
+   "Dont la perte maximale est inconnue à la souscription",
+   "Dont la durée de placement dépasse huit ans",
+   "Dont le capital investi n'est pas garanti"
+  ],
+  "correct": "Dont la perte maximale est inconnue à la souscription",
+  "explication": "L'interdiction vise les risques non bornés ou supérieurs à l'apport initial. Un produit sans garantie en capital, comme un OPCVM actions, peut être démarché."
+ },
+ {
+  "id": "S4-050",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Dans le cadre de MIF 2, le distributeur d'un instrument financier :",
+  "option": [
+   "Informe le producteur des ventes réalisées",
+   "Garantit la performance annoncée par le producteur",
+   "N'a aucun échange avec le producteur"
+  ],
+  "correct": "Informe le producteur des ventes réalisées",
+  "explication": "La gouvernance produit repose sur un échange : le producteur transmet les informations utiles, le distributeur fait remonter les ventes et les difficultés."
+ },
+ {
+  "id": "S4-051",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Un produit est conçu hors de l'EEE par un producteur non soumis à MIF 2. Le marché cible est déterminé :",
+  "option": [
+   "Par le distributeur soumis à MIF 2",
+   "Par personne, le produit en étant dispensé",
+   "Par l'ESMA, pour chaque produit importé"
+  ],
+  "correct": "Par le distributeur soumis à MIF 2",
+  "explication": "En principe, le producteur définit le marché cible. S'il n'est pas soumis à MIF 2, l'obligation repose sur le distributeur : le produit n'en est jamais dispensé."
+ },
+ {
+  "id": "S4-052",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Face à un produit très risqué, l'ESMA ou l'AMF peut :",
+  "option": [
+   "Interdire sa vente aux clients non professionnels",
+   "Obliger le producteur à verser un rendement minimal",
+   "Garantir le capital des clients déjà investis"
+  ],
+  "correct": "Interdire sa vente aux clients non professionnels",
+  "explication": "Les régulateurs peuvent interdire ou limiter la commercialisation et la publicité. Ils ne garantissent ni capital ni rendement."
+ },
+ {
+  "id": "S4-053",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Une brochure met en avant les gains possibles d'un placement. Elle doit aussi :",
+  "option": [
+   "Faire apparaître clairement les risques",
+   "Être validée par chaque client avant diffusion",
+   "Garantir que ces gains seront atteints"
+  ],
+  "correct": "Faire apparaître clairement les risques",
+  "explication": "Tout avantage mentionné s'accompagne d'une présentation claire des risques. L'information est claire, exacte et non trompeuse ; promettre un gain serait trompeur."
+ },
+ {
+  "id": "S4-054",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "À l'issue du délai de réflexion, le silence de la personne démarchée :",
+  "option": [
+   "Ne vaut pas consentement",
+   "Vaut acceptation de l'opération",
+   "Prolonge le délai de 30 jours"
+  ],
+  "correct": "Ne vaut pas consentement",
+  "explication": "Le code monétaire et financier prévoit que le silence ne signifie pas accord : le client doit s'exprimer. Aucun texte ne prolonge le délai."
+ },
+ {
+  "id": "S4-055",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Pour une assurance-vie, le délai de rétractation est de :",
+  "option": [
+   "30 jours, avec ou sans démarchage",
+   "14 jours, uniquement en cas de démarchage",
+   "48 heures, comme pour un ordre de bourse"
+  ],
+  "correct": "30 jours, avec ou sans démarchage",
+  "explication": "L'assurance-vie relève du code des assurances : 30 jours dans tous les cas. Les 14 jours et les 48 heures concernent le démarchage bancaire et financier."
+ },
+ {
+  "id": "S4-056",
+  "theme": 5,
+  "par": "5.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 5.1",
+  "question": "Dans une vente à distance, en cas de litige sur l'information donnée au client, la preuve incombe :",
+  "option": [
+   "Au vendeur",
+   "Au médiateur",
+   "Au client"
+  ],
+  "correct": "Au vendeur",
+  "explication": "C'est au professionnel de prouver qu'il a bien informé le client. Le médiateur propose une solution, il n'apporte pas de preuve."
+ },
+ {
+  "id": "S4-057",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "Une entreprise d'assurance est classée par un PSI comme :",
+  "option": [
+   "Un client professionnel par nature",
+   "Un client professionnel uniquement sur demande",
+   "Un client non professionnel à protéger"
+  ],
+  "correct": "Un client professionnel par nature",
+  "explication": "Les investisseurs agréés ou réglementés (banques, assureurs, sociétés de gestion, fonds de retraite) sont professionnels par leur statut, sans demande ni examen au cas par cas."
+ },
+ {
+  "id": "S4-058",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1 ; CMF art. D533-11",
+  "question": "Une mutuelle est classée par un PSI comme :",
+  "option": [
+   "Un client professionnel par nature",
+   "Un client non professionnel, car elle est sans but lucratif",
+   "Un client professionnel après examen de son dossier"
+  ],
+  "correct": "Un client professionnel par nature",
+  "explication": "Les mutuelles et unions de mutuelles figurent dans la liste réglementaire des clients professionnels, comme les assureurs. C'est leur statut qui compte, pas un examen au cas par cas."
+ },
+ {
+  "id": "S4-059",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "L'État et la Banque de France sont classés par un PSI :",
+  "option": [
+   "Parmi les clients professionnels par nature",
+   "Parmi les clients non professionnels",
+   "En dehors de toute catégorie MIF"
+  ],
+  "correct": "Parmi les clients professionnels par nature",
+  "explication": "L'État, la Banque de France et la Caisse des dépôts sont professionnels du fait de leur statut. La catégorisation MIF s'applique à tous les clients."
+ },
+ {
+  "id": "S4-060",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "Un particulier peut-il devenir contrepartie éligible ?",
+  "option": [
+   "Non, c'est impossible",
+   "Oui, si son portefeuille dépasse 500 000 euros",
+   "Oui, avec l'accord écrit de l'AMF"
+  ],
+  "correct": "Non, c'est impossible",
+  "explication": "Les contreparties éligibles sont toujours des personnes morales. Un particulier peut seulement demander à devenir client professionnel ; le seuil de 500 000 € concerne ce cas."
+ },
+ {
+  "id": "S4-061",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "Une petite entreprise qui n'atteint aucun seuil de taille est classée :",
+  "option": [
+   "Client non professionnel",
+   "Contrepartie éligible",
+   "Client professionnel"
+  ],
+  "correct": "Client non professionnel",
+  "explication": "Une entreprise est professionnelle par nature si elle remplit deux critères sur trois (bilan, chiffre d'affaires, capitaux propres). À défaut, elle est protégée comme un particulier."
+ },
+ {
+  "id": "S4-062",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "Quelle catégorie de clients bénéficie de la protection la plus élevée ?",
+  "option": [
+   "Les clients non professionnels",
+   "Les contreparties éligibles",
+   "Les clients professionnels"
+  ],
+  "correct": "Les clients non professionnels",
+  "explication": "La protection diminue quand la compétence augmente : non professionnel, puis professionnel, puis contrepartie éligible, avec laquelle le PSI traite d'égal à égal."
+ },
+ {
+  "id": "S4-063",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "Un client non professionnel demande à être traité comme professionnel. Ce changement :",
+  "option": [
+   "Est soumis à l'approbation du PSI",
+   "Est soumis à l'approbation de l'AMF",
+   "Est automatique dès la demande"
+  ],
+  "correct": "Est soumis à l'approbation du PSI",
+  "explication": "Le PSI vérifie les critères, informe le client des conséquences, puis accepte ou refuse. Le changement n'est pas automatique et l'AMF n'intervient pas."
+ },
+ {
+  "id": "S4-064",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "Pour définir son horizon de placement, le client :",
+  "option": [
+   "Peut être accompagné par le PSI",
+   "Doit répondre seul, sans aucune aide",
+   "Laisse le PSI décider à sa place"
+  ],
+  "correct": "Peut être accompagné par le PSI",
+  "explication": "Le PSI peut guider le client, par exemple avec une liste d'objectifs, sans répondre pour lui. Aider n'est ni influencer ni décider."
+ },
+ {
+  "id": "S4-065",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "Un client a du mal à formuler ses objectifs d'investissement. Le PSI peut :",
+  "option": [
+   "Lui présenter plusieurs objectifs possibles",
+   "S'interdire toute intervention pour rester neutre",
+   "Remplir le questionnaire à sa place"
+  ],
+  "correct": "Lui présenter plusieurs objectifs possibles",
+  "explication": "Proposer une liste d'objectifs est admis. Remplir le questionnaire à la place du client ne l'est pas ; s'interdire d'intervenir est une règle qui n'existe pas."
+ },
+ {
+  "id": "S4-066",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "Un client annonce à son conseiller qu'il vient de perdre son emploi. Le PSI doit :",
+  "option": [
+   "Actualiser son dossier",
+   "Attendre la prochaine révision annuelle",
+   "Clôturer son compte-titres"
+  ],
+  "correct": "Actualiser son dossier",
+  "explication": "La mise à jour est impérative dès que le client signale un changement, car sa capacité à subir des pertes peut être modifiée. Rien n'impose de clôturer le compte."
+ },
+ {
+  "id": "S4-067",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "Pour garantir la cohérence des réponses d'un client, le PSI :",
+  "option": [
+   "Repère les contradictions manifestes",
+   "Fait valider le questionnaire par l'AMF",
+   "Interroge son employeur et ses proches"
+  ],
+  "correct": "Repère les contradictions manifestes",
+  "explication": "MIF 2 impose de vérifier la cohérence, par exemple avec des questions redondantes, et de déceler les inexactitudes manifestes. Le PSI n'enquête pas auprès de tiers."
+ },
+ {
+  "id": "S4-068",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "La catégorisation MIF d'un PSI français s'applique :",
+  "option": [
+   "À tous ses clients, quelle que soit leur nationalité",
+   "Uniquement à ses clients de l'Espace économique européen",
+   "Uniquement à ses clients résidant en France"
+  ],
+  "correct": "À tous ses clients, quelle que soit leur nationalité",
+  "explication": "Tous les clients sont catégorisés, qu'ils résident dans l'EEE ou en dehors. C'est le PSI qui est soumis à la règle, pas le pays du client."
+ },
+ {
+  "id": "S4-069",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "Un changement de catégorie MIF peut porter :",
+  "option": [
+   "Sur tous les services ou sur certains d'entre eux",
+   "Uniquement sur les produits non complexes",
+   "Uniquement sur la totalité des services"
+  ],
+  "correct": "Sur tous les services ou sur certains d'entre eux",
+  "explication": "Un client peut, par exemple, être traité comme professionnel pour certains services seulement. Rien n'impose un changement global."
+ },
+ {
+  "id": "S4-070",
+  "theme": 6,
+  "par": "6.1.1",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.1",
+  "question": "Un PSI peut-il placer un client dans une catégorie plus protectrice de sa propre initiative ?",
+  "option": [
+   "Oui, il peut en prendre l'initiative",
+   "Non, seul le client peut le demander",
+   "Non, seule l'AMF peut le décider"
+  ],
+  "correct": "Oui, il peut en prendre l'initiative",
+  "explication": "Le PSI peut être à l'origine d'un passage vers un régime plus protecteur. Vers un régime moins protecteur, il faut une demande écrite du client."
+ },
+ {
+  "id": "S4-071",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "Avant de fournir un service, le PSI indique à son client non professionnel :",
+  "option": [
+   "La nature et la fréquence des rapports qu'il recevra",
+   "La liste des contrôles menés par l'AMF dans ses locaux",
+   "Le montant de ses fonds propres et de son bilan"
+  ],
+  "correct": "La nature et la fréquence des rapports qu'il recevra",
+  "explication": "Le client doit savoir ce qu'il recevra et quand : nature, fréquence et dates des rapports. Le bilan du PSI et ses contrôles ne font pas partie de cette information."
+ },
+ {
+  "id": "S4-072",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "Parmi ces informations, laquelle un PSI communique-t-il à ses clients ?",
+  "option": [
+   "L'agrément dont il dispose et l'autorité qui l'a délivré",
+   "Le détail de la rémunération de chacun de ses dirigeants",
+   "Les réclamations des autres clients et leur issue"
+  ],
+  "correct": "L'agrément dont il dispose et l'autorité qui l'a délivré",
+  "explication": "Le client doit pouvoir vérifier que le PSI est agréé et par qui. Les réclamations des autres clients sont confidentielles et le salaire des dirigeants n'est pas exigé."
+ },
+ {
+  "id": "S4-073",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "Un distributeur fournit un conseil indépendant. Il peut recevoir d'un producteur :",
+  "option": [
+   "Des avantages non monétaires mineurs",
+   "Tout avantage, dans la limite fixée par le producteur",
+   "Des rétrocessions, s'il en informe son client"
+  ],
+  "correct": "Des avantages non monétaires mineurs",
+  "explication": "L'indépendance exclut les rétrocessions, même déclarées. Seuls les avantages non monétaires mineurs sont admis, par exemple une réunion de présentation, avec information du client."
+ },
+ {
+  "id": "S4-074",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "Un conseil non indépendant est fourni par un distributeur qui :",
+  "option": [
+   "Propose les produits d'un nombre limité de producteurs",
+   "N'a le droit de percevoir aucune rémunération",
+   "Exerce sans agrément ni immatriculation"
+  ],
+  "correct": "Propose les produits d'un nombre limité de producteurs",
+  "explication": "C'est le cas de nombreux réseaux bancaires. Le statut est légal et autorise des rémunérations du producteur si elles améliorent le service et si le client en est informé."
+ },
+ {
+  "id": "S4-075",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "Dans un document commercial, les performances passées d'un fonds :",
+  "option": [
+   "Sont autorisées, sans préjuger des performances futures",
+   "Sont interdites, car elles trompent les clients",
+   "Garantissent un rendement minimal au client"
+  ],
+  "correct": "Sont autorisées, sans préjuger des performances futures",
+  "explication": "Elles peuvent être présentées avec leur source et le rappel qu'elles ne sont pas un indicateur fiable de l'avenir. Elles ne doivent pas être le thème central du document."
+ },
+ {
+  "id": "S4-076",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "Un fonds existe depuis deux ans. Ses performances passées peuvent être affichées :",
+  "option": [
+   "Sur sa durée d'existence",
+   "À partir de sa cinquième année seulement",
+   "Sur les six derniers mois seulement"
+  ],
+  "correct": "Sur sa durée d'existence",
+  "explication": "La règle est de 5 ans, ou la durée d'existence si le fonds est plus récent. Choisir six mois permettrait de ne montrer que la meilleure période."
+ },
+ {
+  "id": "S4-077",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "Des performances futures peuvent être présentées dans un document commercial :",
+  "option": [
+   "Si elles reposent sur des hypothèses raisonnables",
+   "Si elles prolongent simplement les performances passées",
+   "En aucun cas, quel que soit le produit"
+  ],
+  "correct": "Si elles reposent sur des hypothèses raisonnables",
+  "explication": "Les simulations sont admises, par exemple pour un fonds à formule, si elles s'appuient sur des éléments objectifs. Prolonger le passé ne suffit pas."
+ },
+ {
+  "id": "S4-078",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "Avant une souscription, les coûts réels d'un produit ne sont pas encore connus. Le distributeur :",
+  "option": [
+   "Communique une estimation raisonnable",
+   "Attend le premier relevé annuel pour en parler",
+   "Renonce à commercialiser ce produit"
+  ],
+  "correct": "Communique une estimation raisonnable",
+  "explication": "Le client connaît les coûts totaux avant de souscrire, au besoin par une estimation. Le relevé annuel vient ensuite préciser les montants réels."
+ },
+ {
+  "id": "S4-079",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "Après l'exécution d'un ordre de bourse, un avis d'opéré est envoyé :",
+  "option": [
+   "Aux clients professionnels et non professionnels",
+   "Uniquement aux clients qui en font la demande",
+   "Uniquement aux clients non professionnels"
+  ],
+  "correct": "Aux clients professionnels et non professionnels",
+  "explication": "Tout client reçoit un compte rendu. La seule exception concerne les contreparties éligibles qui ont conclu un accord de reporting spécifique."
+ },
+ {
+  "id": "S4-080",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "L'avis d'opéré d'un ordre de bourse indique notamment :",
+  "option": [
+   "Le prix unitaire et le montant des frais",
+   "L'identité de l'acheteur ou du vendeur en face",
+   "La performance attendue du titre sur un an"
+  ],
+  "correct": "Le prix unitaire et le montant des frais",
+  "explication": "Il détaille l'opération : date, heure, sens, quantité, prix, lieu, frais. La contrepartie reste anonyme et aucune prévision n'y figure."
+ },
+ {
+  "id": "S4-081",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "En gestion sous mandat, le client est averti lorsque son portefeuille a perdu, depuis le dernier relevé :",
+  "option": [
+   "10 % de sa valeur",
+   "50 % de sa valeur",
+   "2 % de sa valeur"
+  ],
+  "correct": "10 % de sa valeur",
+  "explication": "Le PSI doit informer le client dès une baisse de 10 % depuis le dernier relevé, sans attendre le relevé suivant."
+ },
+ {
+  "id": "S4-082",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2",
+  "question": "Dans une brochure, le texte consacré aux risques :",
+  "option": [
+   "N'est pas écrit plus petit que le reste",
+   "Est réservé aux clients professionnels",
+   "Figure uniquement en annexe"
+  ],
+  "correct": "N'est pas écrit plus petit que le reste",
+  "explication": "La police des risques est d'une taille au moins égale à celle utilisée principalement dans le document. Les reléguer en annexe ou en note reviendrait à les cacher."
+ },
+ {
+  "id": "S4-083",
+  "theme": 6,
+  "par": "6.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2 et 6.3",
+  "question": "Quel produit est considéré comme complexe ?",
+  "option": [
+   "Un certificat indexé sur le prix du pétrole",
+   "Une action cotée sur un marché réglementé",
+   "Une part d'OPCVM non structuré"
+  ],
+  "correct": "Un certificat indexé sur le prix du pétrole",
+  "explication": "Un produit dont la valeur dépend d'un autre (indice, matière première) est complexe. Les actions et obligations cotées et les OPCVM non structurés sont non complexes."
+ },
+ {
+  "id": "S4-084",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.3 et 6.2",
+  "question": "Un PSI reçoit d'un producteur un avantage non monétaire mineur. Le client en est informé :",
+  "option": [
+   "Avant la fourniture du service",
+   "Une fois par an, avec son relevé fiscal",
+   "Seulement s'il pose la question"
+  ],
+  "correct": "Avant la fourniture du service",
+  "explication": "« Mineur » ne dispense pas d'informer : l'information est donnée avant le service, pour que le client décide en connaissance de cause, et sans qu'il ait à la demander."
+ },
+ {
+  "id": "S4-085",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.2 et 6.3",
+  "question": "L'invitation d'un conseiller à une réunion de présentation d'un nouveau fonds est :",
+  "option": [
+   "Un avantage non monétaire mineur",
+   "Un avantage interdit dans tous les cas",
+   "Une rétrocession de commission"
+  ],
+  "correct": "Un avantage non monétaire mineur",
+  "explication": "Aucune somme n'est versée et la réunion peut améliorer le service rendu : l'avantage est mineur, donc admis sous conditions. Une rétrocession est, elle, un versement d'argent."
+ },
+ {
+  "id": "S4-086",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.3",
+  "question": "En conseil non indépendant, un PSI peut conserver une rétrocession du producteur :",
+  "option": [
+   "Si elle améliore le service et si le client est informé",
+   "Dans tous les cas, sans condition particulière",
+   "Si l'AMF a autorisé son versement au préalable"
+  ],
+  "correct": "Si elle améliore le service et si le client est informé",
+  "explication": "Deux conditions cumulatives : amélioration de la qualité du service et information préalable du client. L'AMF ne délivre pas d'autorisation au cas par cas."
+ },
+ {
+  "id": "S4-087",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.3",
+  "question": "En gestion sous mandat, les commissions versées par les producteurs de fonds :",
+  "option": [
+   "Ne peuvent pas être conservées par le gérant",
+   "Sont conservées si le client est professionnel",
+   "Sont partagées à parts égales avec le client"
+  ],
+  "correct": "Ne peuvent pas être conservées par le gérant",
+  "explication": "Le gérant choisit les fonds à la place du client : conserver ces commissions fausserait ses choix. S'il en reçoit, il les reverse en totalité au client."
+ },
+ {
+  "id": "S4-088",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.3",
+  "question": "Le test d'appropriation concerne notamment :",
+  "option": [
+   "La réception-transmission d'ordres",
+   "Le conseil en investissement",
+   "La gestion sous mandat"
+  ],
+  "correct": "La réception-transmission d'ordres",
+  "explication": "Appropriation : le client décide seul et passe un ordre, on vérifie ses connaissances. Adéquation : le PSI conseille ou gère, on vérifie aussi sa situation et ses objectifs."
+ },
+ {
+  "id": "S4-089",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.3",
+  "question": "Un client non professionnel passe un ordre sur un produit complexe. Le test d'appropriation est :",
+  "option": [
+   "Obligatoire",
+   "Facultatif",
+   "Interdit"
+  ],
+  "correct": "Obligatoire",
+  "explication": "L'exécution simple, sans test, est réservée aux produits non complexes, à l'initiative du client. Pour un produit complexe, le test est obligatoire."
+ },
+ {
+  "id": "S4-090",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.3",
+  "question": "Le test d'appropriation d'un client n'est pas concluant. Le PSI :",
+  "option": [
+   "Le met en garde, mais l'ordre peut être maintenu",
+   "Transmet le dossier du client à l'AMF",
+   "Refuse l'ordre dans tous les cas"
+  ],
+  "correct": "Le met en garde, mais l'ordre peut être maintenu",
+  "explication": "Appropriation : mise en garde, puis le client décide. Adéquation (conseil, mandat) : le PSI doit s'abstenir. Confondre les deux conduit à choisir une réponse trop stricte."
+ },
+ {
+  "id": "S4-091",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.3",
+  "question": "Le test d'adéquation s'applique :",
+  "option": [
+   "Au conseil en investissement et à la gestion sous mandat",
+   "À tous les services, y compris la tenue de compte",
+   "À la réception-transmission d'ordres uniquement"
+  ],
+  "correct": "Au conseil en investissement et à la gestion sous mandat",
+  "explication": "Il s'impose lorsque le PSI recommande ou décide pour le client. La réception-transmission d'ordres relève du test d'appropriation, plus léger."
+ },
+ {
+  "id": "S4-092",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.3",
+  "question": "Une contrepartie éligible est soumise :",
+  "option": [
+   "À aucun test",
+   "Au test d'appropriation",
+   "Au test d'adéquation"
+  ],
+  "correct": "À aucun test",
+  "explication": "Le PSI traite d'égal à égal avec une contrepartie éligible. Les tests ne concernent que les clients non professionnels et, en version allégée, les professionnels."
+ },
+ {
+  "id": "S4-093",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.3",
+  "question": "En conseil en investissement, la déclaration d'adéquation est remise au client :",
+  "option": [
+   "Avant la transaction",
+   "Dans l'année qui suit la transaction",
+   "Uniquement en cas de réclamation"
+  ],
+  "correct": "Avant la transaction",
+  "explication": "Elle explique en quoi le produit répond au profil du client et l'aide à décider : elle est donc remise avant, sur support durable."
+ },
+ {
+  "id": "S4-094",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.3",
+  "question": "Aucun produit ne correspond aux préférences de durabilité d'un client. Le PSI doit :",
+  "option": [
+   "L'en informer",
+   "Modifier lui-même les préférences du client",
+   "Choisir un autre produit sans le signaler"
+  ],
+  "correct": "L'en informer",
+  "explication": "Le client est informé de l'absence de produit adapté ; il peut alors ajuster ses préférences de sa propre initiative. Le PSI ne les modifie jamais à sa place."
+ },
+ {
+  "id": "S4-095",
+  "theme": 6,
+  "par": "6.3",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.3",
+  "question": "Un PSI propose deux produits dans une offre groupée. Il précise au client :",
+  "option": [
+   "S'il est possible de les acheter séparément",
+   "Que le risque d'un produit annule celui de l'autre",
+   "Que l'achat des deux est toujours obligatoire"
+  ],
+  "correct": "S'il est possible de les acheter séparément",
+  "explication": "Le PSI vérifie l'adéquation de l'ensemble, explique l'effet du regroupement sur les risques et dit si les produits existent séparément."
+ },
+ {
+  "id": "S4-096",
+  "theme": 6,
+  "par": "6.4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.4",
+  "question": "Un PSI reçoit les ordres de ses clients et les transmet à un négociateur. Il doit avoir :",
+  "option": [
+   "Une politique de sélection des intermédiaires",
+   "Un accord de l'AMF pour chaque négociateur",
+   "Sa propre plateforme de négociation"
+  ],
+  "correct": "Une politique de sélection des intermédiaires",
+  "explication": "Le PSI qui n'exécute pas choisit avec soin ceux qui exécutent : c'est la meilleure sélection. Posséder une plateforme ou demander un accord à l'AMF n'est pas exigé."
+ },
+ {
+  "id": "S4-097",
+  "theme": 6,
+  "par": "6.4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.4",
+  "question": "Le principe de meilleure sélection (« best selection ») porte sur le choix :",
+  "option": [
+   "Des intermédiaires qui exécutent les ordres",
+   "Des titres à recommander aux clients",
+   "Des clients les plus rentables"
+  ],
+  "correct": "Des intermédiaires qui exécutent les ordres",
+  "explication": "Sélection : choisir le négociateur (réception-transmission). Exécution : choisir la plateforme (exécution d'ordres). Aucun des deux ne concerne le choix des titres."
+ },
+ {
+  "id": "S4-098",
+  "theme": 6,
+  "par": "6.4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.4",
+  "question": "Le principe de meilleure exécution (« best execution ») s'impose au PSI qui :",
+  "option": [
+   "Exécute les ordres de ses clients",
+   "Conserve les titres de ses clients",
+   "Rédige des analyses financières"
+  ],
+  "correct": "Exécute les ordres de ses clients",
+  "explication": "Il s'agit d'obtenir le meilleur résultat possible lors de l'exécution. L'analyse financière et la conservation ne comportent pas d'exécution d'ordre."
+ },
+ {
+  "id": "S4-099",
+  "theme": 6,
+  "par": "6.4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.4 et 6.2",
+  "question": "Un PSI transmet les ordres de ses clients sans les exécuter. Doit-il informer ses clients ?",
+  "option": [
+   "Oui, sur ses critères de sélection des intermédiaires",
+   "Non, seul l'intermédiaire qui exécute doit le faire",
+   "Non, cette obligation est levée pour ce service"
+  ],
+  "correct": "Oui, sur ses critères de sélection des intermédiaires",
+  "explication": "Le PSI informe ses clients de ses propres critères de sélection. Il ne renvoie pas à la politique de l'intermédiaire et n'est pas dispensé d'informer."
+ },
+ {
+  "id": "S4-100",
+  "theme": 6,
+  "par": "6.4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.4",
+  "question": "Pour un client non professionnel, le meilleur résultat possible est déterminé selon :",
+  "option": [
+   "Le coût total",
+   "La taille de l'ordre",
+   "La rapidité seule"
+  ],
+  "correct": "Le coût total",
+  "explication": "Coût total = prix de l'instrument + frais d'exécution, de compensation et de règlement. Les autres critères comptent moins pour un particulier."
+ },
+ {
+  "id": "S4-101",
+  "theme": 6,
+  "par": "6.4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.4",
+  "question": "Un client impose un lieu d'exécution pour son ordre. Le PSI :",
+  "option": [
+   "L'avertit qu'il perd le bénéfice de la meilleure exécution",
+   "Reste tenu d'obtenir le meilleur résultat sur tous les lieux",
+   "Refuse son ordre, contraire à la politique d'exécution"
+  ],
+  "correct": "L'avertit qu'il perd le bénéfice de la meilleure exécution",
+  "explication": "L'instruction du client est suivie si elle est réalisable, mais le PSI n'est alors plus tenu à la meilleure exécution et doit le prévenir. Il n'a pas à refuser l'ordre."
+ },
+ {
+  "id": "S4-102",
+  "theme": 6,
+  "par": "6.4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.4",
+  "question": "Un PSI revoit sa politique d'exécution des ordres :",
+  "option": [
+   "Chaque année",
+   "Uniquement à la demande de l'AMF",
+   "Tous les cinq ans"
+  ],
+  "correct": "Chaque année",
+  "explication": "La revue est annuelle, et tout changement est communiqué au client. Attendre une demande de l'AMF laisserait la politique devenir obsolète."
+ },
+ {
+  "id": "S4-103",
+  "theme": 6,
+  "par": "6.4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.4",
+  "question": "La politique d'exécution des ordres d'un PSI concerne :",
+  "option": [
+   "Les clients professionnels et non professionnels",
+   "Les clients non professionnels uniquement",
+   "Les contreparties éligibles uniquement"
+  ],
+  "correct": "Les clients professionnels et non professionnels",
+  "explication": "Professionnels et non professionnels sont couverts. Ce sont les contreparties éligibles qui en sont exclues."
+ },
+ {
+  "id": "S4-104",
+  "theme": 6,
+  "par": "6.4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.4",
+  "question": "Un client conteste les conditions d'exécution de son ordre. Le PSI doit :",
+  "option": [
+   "Démontrer qu'il a respecté sa politique d'exécution",
+   "Rembourser l'ordre sans examiner la demande",
+   "Demander au client de prouver l'erreur"
+  ],
+  "correct": "Démontrer qu'il a respecté sa politique d'exécution",
+  "explication": "La preuve pèse sur le PSI, qui conserve la trace de ses exécutions. Il n'est pas tenu de rembourser d'office."
+ },
+ {
+  "id": "S4-105",
+  "theme": 6,
+  "par": "6.4",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.4",
+  "question": "Pour choisir une plateforme d'exécution, un PSI tient compte :",
+  "option": [
+   "De plusieurs critères, dont le prix et la rapidité",
+   "Du prix affiché, à l'exclusion de tout autre critère",
+   "De la rémunération que lui verse la plateforme"
+  ],
+  "correct": "De plusieurs critères, dont le prix et la rapidité",
+  "explication": "Prix, coût, rapidité, probabilité d'exécution, taille et nature de l'ordre sont pris en compte. L'intérêt financier du PSI n'est jamais un critère admis."
+ },
+ {
+  "id": "S4-106",
+  "theme": 9,
+  "par": "9.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 9.2",
+  "question": "Deux ordres d'achat à cours limité sont en attente, l'un à 20,10 €, l'autre à 20,00 €. Le premier exécuté est :",
+  "option": [
+   "Celui à 20,10 €",
+   "Le plus ancien des deux",
+   "Celui à 20,00 €"
+  ],
+  "correct": "Celui à 20,10 €",
+  "explication": "Première règle : le prix. À l'achat, la limite la plus élevée passe devant. L'heure ne départage que des ordres au même prix."
+ },
+ {
+  "id": "S4-107",
+  "theme": 9,
+  "par": "9.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 9.2",
+  "question": "Deux ordres d'achat ont la même limite de prix. Est exécuté en premier :",
+  "option": [
+   "L'ordre arrivé le premier dans le carnet",
+   "L'ordre qui porte sur la plus grande quantité",
+   "L'ordre d'un client professionnel"
+  ],
+  "correct": "L'ordre arrivé le premier dans le carnet",
+  "explication": "Prix d'abord, puis ordre chronologique. Ni la taille de l'ordre ni la qualité du client ne donnent de priorité."
+ },
+ {
+  "id": "S4-108",
+  "theme": 9,
+  "par": "9.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 9.2",
+  "question": "Dans le carnet d'ordres d'Euronext, la taille d'un ordre à cours limité :",
+  "option": [
+   "Ne lui donne aucune priorité",
+   "Le rend prioritaire s'il est plus important",
+   "Le rend prioritaire s'il est plus petit"
+  ],
+  "correct": "Ne lui donne aucune priorité",
+  "explication": "Les deux seules règles de priorité sont le prix, puis l'heure d'arrivée. La quantité n'intervient pas."
+ },
+ {
+  "id": "S4-109",
+  "theme": 9,
+  "par": "9.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 9.2",
+  "question": "Deux ordres de vente à cours limité sont en attente, l'un à 50 €, l'autre à 51 €. Le premier exécuté est :",
+  "option": [
+   "Celui à 50 €",
+   "Celui qui porte sur le plus de titres",
+   "Celui à 51 €"
+  ],
+  "correct": "Celui à 50 €",
+  "explication": "À la vente, la limite la plus basse est prioritaire : c'est la plus intéressante pour l'acheteur. À l'achat, c'est l'inverse."
+ },
+ {
+  "id": "S4-110",
+  "theme": 9,
+  "par": "9.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 9.2",
+  "question": "Un investisseur qui passe un ordre au marché :",
+  "option": [
+   "Ne maîtrise pas son prix d'exécution",
+   "Est certain d'obtenir le meilleur prix du jour",
+   "Fixe le prix maximal qu'il accepte de payer"
+  ],
+  "correct": "Ne maîtrise pas son prix d'exécution",
+  "explication": "L'ordre au marché est prioritaire, mais sans condition de prix : il est exécuté au prix disponible, qui n'est pas forcément le meilleur de la journée."
+ },
+ {
+  "id": "S4-111",
+  "theme": 9,
+  "par": "9.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 9.2",
+  "question": "Un investisseur qui passe un ordre à cours limité prend le risque :",
+  "option": [
+   "De ne pas être exécuté",
+   "De ne pas connaître son prix maximal",
+   "De payer plus cher que sa limite"
+  ],
+  "correct": "De ne pas être exécuté",
+  "explication": "La limite protège sur le prix, mais si le cours ne l'atteint pas, l'ordre reste sans exécution. C'est l'inverse de l'ordre au marché."
+ },
+ {
+  "id": "S4-112",
+  "theme": 9,
+  "par": "9.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 9.2",
+  "question": "La cotation au fixing concerne principalement :",
+  "option": [
+   "Les valeurs les moins liquides",
+   "Les valeurs les plus échangées",
+   "Les valeurs du CAC 40"
+  ],
+  "correct": "Les valeurs les moins liquides",
+  "explication": "Les ordres sont accumulés, puis confrontés à heure fixe, ce qui convient aux titres peu échangés. Les valeurs liquides, dont celles du CAC 40, cotent en continu."
+ },
+ {
+  "id": "S4-113",
+  "theme": 9,
+  "par": "9.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 9.2",
+  "question": "Un investisseur peut-il annuler un ordre de bourse ?",
+  "option": [
+   "Oui, tant qu'il n'est pas exécuté",
+   "Oui, dans les 48 heures suivant l'exécution",
+   "Non, un ordre transmis est définitif"
+  ],
+  "correct": "Oui, tant qu'il n'est pas exécuté",
+  "explication": "L'annulation est libre avant l'exécution. Une fois l'ordre exécuté, la transaction est conclue avec un autre investisseur et ne peut plus être défaite."
+ },
+ {
+  "id": "S4-114",
+  "theme": 9,
+  "par": "9.2",
+  "cat": "A",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 9.2",
+  "question": "Pour vendre une action seulement si son cours baisse jusqu'à un niveau donné, un investisseur utilise :",
+  "option": [
+   "Un ordre à seuil de déclenchement",
+   "Un ordre à la meilleure limite",
+   "Un ordre au marché"
+  ],
+  "correct": "Un ordre à seuil de déclenchement",
+  "explication": "L'ordre à seuil se déclenche quand le cours franchit le niveau choisi : il sert à limiter une perte. Les deux autres sont exécutables immédiatement."
+ },
+ {
+  "id": "S4-115",
+  "theme": 1,
+  "par": "1.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 1.1",
+  "question": "En France, l'autorité macro-prudentielle est :",
+  "option": [
+   "Le Haut Conseil de stabilité financière",
+   "Le Comité consultatif du secteur financier",
+   "L'Autorité des marchés financiers"
+  ],
+  "correct": "Le Haut Conseil de stabilité financière",
+  "explication": "Macro-prudentiel = surveiller le système financier dans son ensemble : c'est le HCSF. L'AMF surveille les marchés, le CCSF étudie les relations avec les clients."
+ },
+ {
+  "id": "S4-116",
+  "theme": 1,
+  "par": "1.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 1.1",
+  "question": "L'AMF a notamment pour mission de veiller :",
+  "option": [
+   "À la protection de l'épargne",
+   "À la solidité financière des banques",
+   "À la fixation des taux d'intérêt"
+  ],
+  "correct": "À la protection de l'épargne",
+  "explication": "L'AMF protège l'épargne, l'information des investisseurs et le bon fonctionnement des marchés. La solidité des banques relève de l'ACPR et de la BCE, les taux de la BCE."
+ },
+ {
+  "id": "S4-117",
+  "theme": 1,
+  "par": "1.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 1.1",
+  "question": "Le contrôle des entreprises d'assurance en France relève :",
+  "option": [
+   "De l'ACPR",
+   "De l'AMF",
+   "Du HCSF"
+  ],
+  "correct": "De l'ACPR",
+  "explication": "L'ACPR agrée et surveille les assureurs et les entreprises d'investissement. L'AMF agrée les sociétés de gestion ; le HCSF surveille le système dans son ensemble."
+ },
+ {
+  "id": "S4-118",
+  "theme": 1,
+  "par": "1.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 1.1",
+  "question": "Le CCSF a pour rôle :",
+  "option": [
+   "D'étudier les relations entre les établissements et leurs clients",
+   "De surveiller les risques du système financier dans son ensemble",
+   "De sanctionner les établissements qui ne respectent pas la loi"
+  ],
+  "correct": "D'étudier les relations entre les établissements et leurs clients",
+  "explication": "Le CCSF est consultatif : il rend des avis et des recommandations. Il n'a aucun pouvoir de sanction, et la surveillance globale revient au HCSF."
+ },
+ {
+  "id": "S4-119",
+  "theme": 1,
+  "par": "1.2.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 1.2.1",
+  "question": "Un PSI agréé en France souhaite exercer en Italie. Grâce au passeport européen, il :",
+  "option": [
+   "N'a pas à demander un nouvel agrément",
+   "Doit obtenir un second agrément italien",
+   "Doit créer une filiale en Italie"
+  ],
+  "correct": "N'a pas à demander un nouvel agrément",
+  "explication": "Le passeport repose sur la reconnaissance mutuelle des agréments : celui du pays d'origine suffit dans l'EEE, sans filiale obligatoire."
+ },
+ {
+  "id": "S4-120",
+  "theme": 1,
+  "par": "1.2.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 1.2.1",
+  "question": "Le passeport européen permet d'exercer dans un autre État :",
+  "option": [
+   "Avec ou sans succursale",
+   "Uniquement avec l'accord de la BCE",
+   "Uniquement en créant une filiale"
+  ],
+  "correct": "Avec ou sans succursale",
+  "explication": "Deux voies : le libre établissement, avec une succursale, ou la libre prestation de services, sans implantation. La filiale n'est pas nécessaire."
+ },
+ {
+  "id": "S4-121",
+  "theme": 1,
+  "par": "1.2.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 1.2.1",
+  "question": "La reconnaissance mutuelle attachée au passeport européen porte sur :",
+  "option": [
+   "Les agréments",
+   "Les régimes fiscaux",
+   "Les diplômes"
+  ],
+  "correct": "Les agréments",
+  "explication": "Chaque pays reconnaît les agréments délivrés par les autorités des autres pays. Diplômes et fiscalité n'ont rien à voir avec le passeport financier."
+ },
+ {
+  "id": "S4-122",
+  "theme": 1,
+  "par": "1.2.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 1.2.1",
+  "question": "Dans l'Union européenne, la surveillance du risque systémique est assurée par :",
+  "option": [
+   "Le Comité européen du risque systémique",
+   "L'Autorité européenne des marchés financiers",
+   "Le Parlement européen"
+  ],
+  "correct": "Le Comité européen du risque systémique",
+  "explication": "Le CERS assure la surveillance macro-prudentielle européenne, comme le HCSF en France. L'ESMA veille à la régulation des marchés financiers."
+ },
+ {
+  "id": "S4-123",
+  "theme": 1,
+  "par": "1.5.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 1.5.1",
+  "question": "La Banque de France peut-elle émettre des billets en euros ?",
+  "option": [
+   "Oui, tout comme la BCE",
+   "Non, seul l'État français le peut",
+   "Non, seule la BCE le peut"
+  ],
+  "correct": "Oui, tout comme la BCE",
+  "explication": "La BCE et les banques centrales nationales de la zone euro sont toutes habilitées. Le mot « seule » est le piège : le monopole de la BCE n'existe pas."
+ },
+ {
+  "id": "S4-124",
+  "theme": 1,
+  "par": "1.5.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 1.5.1",
+  "question": "L'objectif principal de la politique monétaire de la zone euro est :",
+  "option": [
+   "La stabilité des prix",
+   "La hausse des marchés boursiers",
+   "Le financement des États"
+  ],
+  "correct": "La stabilité des prix",
+  "explication": "La BCE maîtrise d'abord l'inflation. Soutenir la croissance vient ensuite ; financer les États ou faire monter la bourse ne fait pas partie de ses objectifs."
+ },
+ {
+  "id": "S4-125",
+  "theme": 1,
+  "par": "1.5.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 1.5.1",
+  "question": "Dans l'Union européenne, la politique fiscale :",
+  "option": [
+   "Relève de chaque État membre",
+   "Est identique dans toute la zone euro",
+   "Est fixée par la BCE"
+  ],
+  "correct": "Relève de chaque État membre",
+  "explication": "La politique monétaire est commune à la zone euro, mais la politique fiscale reste nationale. La BCE n'a aucune compétence fiscale."
+ },
+ {
+  "id": "S4-126",
+  "theme": 6,
+  "par": "6.1.2",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.2 ; CNIL (RGPD art. 4)",
+  "question": "Le consentement d'un client au traitement de ses données est donné :",
+  "option": [
+   "Pour une finalité précise",
+   "De façon générale, pour tous les usages",
+   "De façon tacite, par son silence"
+  ],
+  "correct": "Pour une finalité précise",
+  "explication": "Le consentement est « spécifique » : un consentement correspond à un traitement et à une finalité. Un accord général n'est pas valable, et le silence ne vaut pas accord."
+ },
+ {
+  "id": "S4-127",
+  "theme": 6,
+  "par": "6.1.2",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.2 ; CNIL (RGPD art. 4)",
+  "question": "Une case de consentement déjà cochée sur un formulaire :",
+  "option": [
+   "Ne vaut pas consentement au sens du RGPD",
+   "Vaut consentement si le client valide le formulaire",
+   "Vaut consentement si le client est professionnel"
+  ],
+  "correct": "Ne vaut pas consentement au sens du RGPD",
+  "explication": "Le consentement est « univoque » : il exige un acte positif clair de la personne. Une case précochée ne prouve aucun choix."
+ },
+ {
+  "id": "S4-128",
+  "theme": 6,
+  "par": "6.1.2",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.2",
+  "question": "Les données personnelles d'un client sont conservées :",
+  "option": [
+   "Pour une durée limitée au besoin du traitement",
+   "Sans limite de durée, par sécurité",
+   "Pendant un an, dans tous les cas"
+  ],
+  "correct": "Pour une durée limitée au besoin du traitement",
+  "explication": "La durée se limite au strict nécessaire, sauf durée imposée par un texte, comme les 5 ans du code monétaire et financier pour les transactions."
+ },
+ {
+  "id": "S4-129",
+  "theme": 6,
+  "par": "6.1.2",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.1.2",
+  "question": "Un client demande à connaître les données que sa banque détient sur lui. La banque :",
+  "option": [
+   "Doit lui donner accès à ces données",
+   "Peut refuser en invoquant le secret bancaire",
+   "Doit d'abord obtenir l'accord de la CNIL"
+  ],
+  "correct": "Doit lui donner accès à ces données",
+  "explication": "Le client a un droit d'accès à ses propres données. Le secret bancaire le protège vis-à-vis des tiers, pas contre lui-même."
+ },
+ {
+  "id": "S4-130",
+  "theme": 6,
+  "par": "6.6",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.6",
+  "question": "Dans un compte-titres démembré, les revenus des titres reviennent :",
+  "option": [
+   "À l'usufruitier",
+   "Aux deux, à parts égales",
+   "Au nu-propriétaire"
+  ],
+  "correct": "À l'usufruitier",
+  "explication": "Usufruit = usage et revenus ; nue-propriété = capital. Moyen de s'en souvenir : l'usu-fruit-ier récolte les fruits."
+ },
+ {
+  "id": "S4-131",
+  "theme": 6,
+  "par": "6.6",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.6",
+  "question": "Le démembrement de propriété peut porter :",
+  "option": [
+   "Sur un compte-titres comme sur un immeuble",
+   "Uniquement sur des titres non cotés",
+   "Uniquement sur un bien immobilier"
+  ],
+  "correct": "Sur un compte-titres comme sur un immeuble",
+  "explication": "Tout droit de propriété peut être démembré, y compris sur un portefeuille de titres, et sans autorisation de l'AMF. Le lien exclusif avec l'immobilier est une idée reçue."
+ },
+ {
+  "id": "S4-132",
+  "theme": 6,
+  "par": "6.6",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.6",
+  "question": "Dans un démembrement, le nu-propriétaire d'un portefeuille de titres détient :",
+  "option": [
+   "Le capital, sans les revenus",
+   "Les revenus, sans le capital",
+   "Le capital et les revenus"
+  ],
+  "correct": "Le capital, sans les revenus",
+  "explication": "Le portefeuille appartient au nu-propriétaire, les revenus à l'usufruitier. Détenir les deux, c'est la pleine propriété."
+ },
+ {
+  "id": "S4-133",
+  "theme": 6,
+  "par": "6.6",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.6",
+  "question": "Une procuration sur un compte prend fin :",
+  "option": [
+   "Au décès du titulaire",
+   "Automatiquement au bout de cinq ans",
+   "Uniquement sur décision d'un juge"
+  ],
+  "correct": "Au décès du titulaire",
+  "explication": "Elle cesse au décès du titulaire et peut être révoquée à tout moment. Aucune durée légale de cinq ans ni intervention d'un juge n'est prévue."
+ },
+ {
+  "id": "S4-134",
+  "theme": 6,
+  "par": "6.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.7 ; Banque de France",
+  "question": "Le FICP recense :",
+  "option": [
+   "Les incidents de remboursement de crédits",
+   "L'ensemble des comptes ouverts en France",
+   "Les émetteurs de chèques sans provision"
+  ],
+  "correct": "Les incidents de remboursement de crédits",
+  "explication": "FICP : crédits. FCC : chèques. FICOBA : comptes bancaires. La lettre C de FICP renvoie aux crédits aux particuliers."
+ },
+ {
+  "id": "S4-135",
+  "theme": 6,
+  "par": "6.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.7 ; Banque de France",
+  "question": "Un particulier dépose un dossier de surendettement. Il est inscrit :",
+  "option": [
+   "Au FICP",
+   "Au FICOBA",
+   "Au FCC"
+  ],
+  "correct": "Au FICP",
+  "explication": "Le surendettement est lié aux crédits et aux dettes : FICP. Le FCC concerne les chèques et cartes, le FICOBA recense simplement les comptes."
+ },
+ {
+  "id": "S4-136",
+  "theme": 6,
+  "par": "6.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.7",
+  "question": "Le FICP est tenu par :",
+  "option": [
+   "La Banque de France",
+   "L'ORIAS",
+   "L'AMF"
+  ],
+  "correct": "La Banque de France",
+  "explication": "La Banque de France gère le FICP et reçoit aussi les dossiers de surendettement. L'AMF et l'ORIAS n'ont aucun rôle dans le crédit aux particuliers."
+ },
+ {
+  "id": "S4-137",
+  "theme": 6,
+  "par": "6.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.7",
+  "question": "Un dossier de surendettement est déposé :",
+  "option": [
+   "Par la personne endettée elle-même",
+   "Par l'établissement prêteur",
+   "Par l'un de ses créanciers"
+  ],
+  "correct": "Par la personne endettée elle-même",
+  "explication": "Seule la personne endettée peut saisir la commission, par l'intermédiaire de la Banque de France. Un créancier dispose d'autres recours."
+ },
+ {
+  "id": "S4-138",
+  "theme": 6,
+  "par": "6.9",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.9",
+  "question": "La loi Sapin 2 restreint la publicité électronique :",
+  "option": [
+   "Sur les contrats très risqués, auprès du grand public",
+   "Sur tous les placements, auprès de tous les clients",
+   "Sur les livrets d'épargne, auprès des particuliers"
+  ],
+  "correct": "Sur les contrats très risqués, auprès du grand public",
+  "explication": "Deux critères à retenir : produits spéculatifs (options binaires, CFD) et clients non professionnels. Une réponse qui vise tous les titres ou tous les clients est trop large."
+ },
+ {
+  "id": "S4-139",
+  "theme": 6,
+  "par": "6.9",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.9",
+  "question": "Un CFD est un contrat qui porte :",
+  "option": [
+   "Sur la variation de cours d'un sous-jacent",
+   "Sur la propriété d'une action",
+   "Sur un prêt à taux fixe"
+  ],
+  "correct": "Sur la variation de cours d'un sous-jacent",
+  "explication": "Le CFD paie la différence entre deux cours, sans détenir le titre. C'est un produit dérivé, avec un effet de levier."
+ },
+ {
+  "id": "S4-140",
+  "theme": 6,
+  "par": "6.9",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.9",
+  "question": "L'effet de levier d'un CFD :",
+  "option": [
+   "Amplifie les gains et les pertes",
+   "Amplifie uniquement les gains",
+   "Supprime le risque de perte"
+  ],
+  "correct": "Amplifie les gains et les pertes",
+  "explication": "Avec un dépôt réduit, l'investisseur s'expose à un montant plus élevé : l'amplification joue dans les deux sens."
+ },
+ {
+  "id": "S4-141",
+  "theme": 6,
+  "par": "6.9",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 6.9",
+  "question": "En France, la vente d'options binaires à des particuliers est :",
+  "option": [
+   "Interdite",
+   "Autorisée sur internet uniquement",
+   "Autorisée avec un avertissement"
+  ],
+  "correct": "Interdite",
+  "explication": "L'AMF l'interdit depuis 2019. À distinguer des CFD, dont la vente aux particuliers est restreinte (levier limité, pas de solde négatif) mais pas interdite."
+ },
+ {
+  "id": "S4-142",
+  "theme": 7,
+  "par": "7.8",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 7.8",
+  "question": "Sauf cas particulier, la valeur liquidative d'un OPCVM est calculée au moins :",
+  "option": [
+   "Deux fois par mois",
+   "Une fois par trimestre",
+   "Une fois par an"
+  ],
+  "correct": "Deux fois par mois",
+  "explication": "Le minimum réglementaire est de deux fois par mois ; beaucoup de fonds sont valorisés chaque jour. Le trimestre est la périodicité du relevé de gestion sous mandat."
+ },
+ {
+  "id": "S4-143",
+  "theme": 7,
+  "par": "7.8",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 7.8",
+  "question": "Pour savoir tous les combien un fonds est valorisé, un investisseur consulte :",
+  "option": [
+   "Le prospectus du fonds",
+   "Sa convention de compte-titres",
+   "Son dernier avis d'opéré"
+  ],
+  "correct": "Le prospectus du fonds",
+  "explication": "Le prospectus et le DIC décrivent le fonctionnement du fonds. La convention régit la relation avec le PSI, l'avis d'opéré confirme une opération."
+ },
+ {
+  "id": "S4-144",
+  "theme": 7,
+  "par": "7.8",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 7.8",
+  "question": "La valeur liquidative d'une part de FCP est égale :",
+  "option": [
+   "À l'actif net divisé par le nombre de parts",
+   "À la moyenne des cours des actions du portefeuille",
+   "À la valeur nominale fixée à la création du fonds"
+  ],
+  "correct": "À l'actif net divisé par le nombre de parts",
+  "explication": "Actif net = portefeuille moins dettes. Divisé par le nombre de parts, il donne ce que toucherait chaque porteur si le fonds était liquidé."
+ },
+ {
+  "id": "S4-145",
+  "theme": 7,
+  "par": "7.8",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 7.8",
+  "question": "Un investisseur souscrit un OPCVM actions. Lorsqu'il passe son ordre, la valeur liquidative appliquée est :",
+  "option": [
+   "Inconnue",
+   "Garantie",
+   "Connue"
+  ],
+  "correct": "Inconnue",
+  "explication": "Elle sera calculée sur les cours de clôture, après l'heure limite. Seuls les fonds monétaires peuvent être souscrits à valeur liquidative connue."
+ },
+ {
+  "id": "S4-146",
+  "theme": 7,
+  "par": "7.10",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 7.10",
+  "question": "Dans le régime français des ICO issu de la loi PACTE, le visa de l'AMF est :",
+  "option": [
+   "Facultatif",
+   "Délivré conjointement avec l'ACPR",
+   "Obligatoire"
+  ],
+  "correct": "Facultatif",
+  "explication": "L'émetteur « peut » solliciter un visa. Sans visa, l'offre reste légale, mais le démarchage du grand public est interdit. Ce régime est remplacé progressivement par le règlement MiCA."
+ },
+ {
+  "id": "S4-147",
+  "theme": 7,
+  "par": "7.10",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 7.10",
+  "question": "Selon la loi PACTE, une ICO réalisée sans visa de l'AMF :",
+  "option": [
+   "Est légale, mais sans démarchage du grand public",
+   "Est réservée aux établissements de crédit",
+   "Est interdite en toutes circonstances"
+  ],
+  "correct": "Est légale, mais sans démarchage du grand public",
+  "explication": "Le visa est un avantage commercial, pas une condition de légalité. Ce régime est progressivement remplacé par MiCA."
+ },
+ {
+  "id": "S4-148",
+  "theme": 7,
+  "par": "7.10",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 7.10 (règlement MiCA, art. 3)",
+  "question": "Un crypto-actif qui vise une valeur stable en se référant à plusieurs monnaies est :",
+  "option": [
+   "Un jeton se référant à des actifs (ART)",
+   "Un jeton de monnaie électronique (EMT)",
+   "Un jeton utilitaire (utility token)"
+  ],
+  "correct": "Un jeton se référant à des actifs (ART)",
+  "explication": "ART : panier de valeurs ou de droits. EMT : une seule monnaie officielle. Utilitaire : accès à un bien ou à un service, sans promesse de stabilité."
+ },
+ {
+  "id": "S4-149",
+  "theme": 7,
+  "par": "7.10",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 7.10 (règlement MiCA, art. 3)",
+  "question": "Une plateforme de jeux émet un jeton qui sert seulement à accéder à ses services. Il s'agit :",
+  "option": [
+   "D'un jeton utilitaire",
+   "D'un jeton se référant à des actifs",
+   "D'un jeton de monnaie électronique"
+  ],
+  "correct": "D'un jeton utilitaire",
+  "explication": "Repère : utilitaire = utiliser un service de l'émetteur. Les deux autres jetons visent une valeur stable, sur une monnaie (EMT) ou sur des actifs (ART)."
+ },
+ {
+  "id": "S4-150",
+  "theme": 7,
+  "par": "7.10",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 7.10",
+  "question": "Un investisseur en crypto-actifs peut perdre :",
+  "option": [
+   "La totalité de son capital",
+   "La moitié de son capital au maximum",
+   "Uniquement ses gains"
+  ],
+  "correct": "La totalité de son capital",
+  "explication": "L'AMF rappelle le risque de perte partielle ou totale et l'absence de garantie de liquidité. Aucun plafond de perte n'existe."
+ },
+ {
+  "id": "S4-151",
+  "theme": 8,
+  "par": "8.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 8.7",
+  "question": "Une entreprise demande elle-même une évaluation de ses pratiques ESG. Cette notation est dite :",
+  "option": [
+   "Sollicitée",
+   "Réglementaire",
+   "Déclarative"
+  ],
+  "correct": "Sollicitée",
+  "explication": "Sollicitée = demandée par l'émetteur. Déclarative = réalisée sans l'accord de l'entreprise et payée par les investisseurs. Les autorités n'interviennent pas."
+ },
+ {
+  "id": "S4-152",
+  "theme": 8,
+  "par": "8.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 8.7",
+  "question": "Une notation extra-financière réalisée sans l'accord de l'entreprise est dite :",
+  "option": [
+   "Déclarative",
+   "Sollicitée",
+   "Certifiée"
+  ],
+  "correct": "Déclarative",
+  "explication": "La notation déclarative est rémunérée par les investisseurs. La notation sollicitée est demandée par l'entreprise notée."
+ },
+ {
+  "id": "S4-153",
+  "theme": 8,
+  "par": "8.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 8.7",
+  "question": "Un fonds dont une partie des revenus est versée à une association est un produit :",
+  "option": [
+   "De partage",
+   "D'investissement solidaire",
+   "De capitalisation"
+  ],
+  "correct": "De partage",
+  "explication": "Partage : les revenus sont donnés, à hauteur de 25 % au moins. Investissement solidaire : c'est l'épargne elle-même qui finance l'économie sociale et solidaire."
+ },
+ {
+  "id": "S4-154",
+  "theme": 8,
+  "par": "8.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 8.7",
+  "question": "Un produit d'investissement solidaire consiste :",
+  "option": [
+   "À financer des entreprises solidaires avec une part de l'épargne",
+   "À reverser une part des intérêts à une association caritative",
+   "À répartir les gains entre les clients d'une même banque"
+  ],
+  "correct": "À financer des entreprises solidaires avec une part de l'épargne",
+  "explication": "L'épargne est investie, pour 10 % au moins, dans l'économie sociale et solidaire. Reverser des intérêts, c'est un produit de partage ; la « répartition » n'existe pas dans le label Finansol."
+ },
+ {
+  "id": "S4-155",
+  "theme": 8,
+  "par": "8.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 8.7",
+  "question": "L'approche ISR « best effort » privilégie les entreprises :",
+  "option": [
+   "Qui améliorent leurs pratiques ESG",
+   "Les mieux notées de leur secteur",
+   "Les plus performantes en bourse"
+  ],
+  "correct": "Qui améliorent leurs pratiques ESG",
+  "explication": "Best effort : les progrès dans le temps. Best-in-class : les mieux notées de chaque secteur. La performance boursière n'est pas un critère ESG."
+ },
+ {
+  "id": "S4-156",
+  "theme": 8,
+  "par": "8.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 8.7",
+  "question": "L'agrément ESUS s'adresse :",
+  "option": [
+   "Aux entreprises d'utilité sociale non cotées",
+   "Aux sociétés de gestion de portefeuille",
+   "Aux grandes entreprises cotées"
+  ],
+  "correct": "Aux entreprises d'utilité sociale non cotées",
+  "explication": "ESUS = Entreprise Solidaire d'Utilité Sociale. L'agrément facilite le financement d'associations et d'entreprises non cotées, pas de fonds ni de sociétés cotées."
+ },
+ {
+  "id": "S4-157",
+  "theme": 8,
+  "par": "8.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 8.7",
+  "question": "Selon le règlement SFDR, un produit « article 9 » :",
+  "option": [
+   "A pour objectif l'investissement durable",
+   "Est réservé aux clients professionnels",
+   "N'intègre aucun critère de durabilité"
+  ],
+  "correct": "A pour objectif l'investissement durable",
+  "explication": "Article 9 : objectif d'investissement durable. Article 8 : promotion de caractéristiques environnementales ou sociales. Le classement ne dépend pas du type de client."
+ },
+ {
+  "id": "S4-158",
+  "theme": 8,
+  "par": "8.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 8.7",
+  "question": "Le label ISR a été créé par :",
+  "option": [
+   "Le ministère de l'Économie et des Finances",
+   "L'association Finansol, devenue label public",
+   "La Commission européenne, pour toute l'Union"
+  ],
+  "correct": "Le ministère de l'Économie et des Finances",
+  "explication": "ISR et Greenfin sont des labels publics français. Finansol est un label privé, créé par une association et consacré à l'épargne solidaire."
+ },
+ {
+  "id": "S4-159",
+  "theme": 8,
+  "par": "8.7",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 8.7",
+  "question": "Un fonds de droit étranger peut-il obtenir le label ISR ?",
+  "option": [
+   "Oui, comme un fonds français",
+   "Non, sauf s'il investit uniquement en actions",
+   "Non, le label est réservé aux fonds français"
+  ],
+  "correct": "Oui, comme un fonds français",
+  "explication": "Les labels ISR et Greenfin sont ouverts aux fonds français et étrangers, investis en actions, obligations, monétaire ou immobilier."
+ },
+ {
+  "id": "S4-160",
+  "theme": 9,
+  "par": "9.4",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 9.4",
+  "question": "Un teneur de marché (market maker) s'engage :",
+  "option": [
+   "À proposer des prix à l'achat et à la vente",
+   "À contrôler les ordres des autres membres du marché",
+   "À garantir le paiement de toutes les transactions"
+  ],
+  "correct": "À proposer des prix à l'achat et à la vente",
+  "explication": "Il apporte de la liquidité en affichant une double cotation. La garantie de bonne fin revient à la chambre de compensation, la surveillance à l'entreprise de marché et à l'AMF."
+ },
+ {
+  "id": "S4-161",
+  "theme": 9,
+  "par": "9.4",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 9.4",
+  "question": "L'intervention d'un teneur de marché sur une action vise principalement :",
+  "option": [
+   "À améliorer sa liquidité",
+   "À empêcher son cours de baisser",
+   "À garantir son dividende"
+  ],
+  "correct": "À améliorer sa liquidité",
+  "explication": "Grâce à lui, un investisseur trouve toujours un prix pour acheter ou vendre. Il ne soutient pas le cours et ne garantit aucun revenu."
+ },
+ {
+  "id": "S4-162",
+  "theme": 10,
+  "par": "10.1",
+  "cat": "C",
+  "source": "Fiches AMF (First Finance)",
+  "ref": "AMF 10.1 et 1.5.1",
+  "question": "La bonne fin des transactions négociées en bourse est garantie par :",
+  "option": [
+   "La chambre de compensation",
+   "L'entreprise de marché",
+   "Le teneur de marché"
+  ],
+  "correct": "La chambre de compensation",
+  "explication": "La chambre de compensation devient la contrepartie de l'acheteur et du vendeur. Le teneur de marché apporte la liquidité, l'entreprise de marché organise les échanges."
  }
 ]
